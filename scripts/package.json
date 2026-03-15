@@ -1,0 +1,7 @@
+{
+  "name": "cline-build-scripts",
+  "version": "1.0.0",
+  "scripts": {
+    "vsix": "cd ../cline && .\\node_modules\\.bin\\vsce package"
+  }
+}

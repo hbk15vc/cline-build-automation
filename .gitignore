@@ -1,0 +1,16 @@
+# 클론된 cline 소스 (빌드 시 자동 다운로드됨)
+cline/
+
+# 임시 스크립트
+scripts/_fix-encoding.ps1
+scripts/_clean-webview.ps1
+
+# 빌드 아티팩트
+*.vsix
+
+# Node
+node_modules/
+
+# 로그
+*.log
+.claude/test-results/
